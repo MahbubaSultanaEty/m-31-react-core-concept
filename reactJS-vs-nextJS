@@ -1,0 +1,37 @@
+1️⃣React – শুধু UI বানানোর library, তোমাকে routing, server-side, bundling সব আলাদা manage করতে হবে।
+
+* React মূলত একটি UI library, অর্থাৎ শুধু user interface বানানোর জন্য।
+
+* Component-based, অর্থাৎ ছোট ছোট reusable pieces এ কাজ করা যায়।
+
+* Routing, server-side rendering (SSR), bundling সব আলাদা manage করতে হয় – অর্থাৎ তুমি চাইলে React Router, Webpack/Vite, এবং Node/Express ব্যবহার করে সব setup করতে পারো।
+
+* এটা খুব flexible, কিন্তু নতুন developer এর জন্য কখনো কখনো heavy হতে পারে কারণ সব কিছুর responsibility তোমারই।
+
+
+
+2️⃣Next.js – React এর ওপর built full-stack framework, SEO, SSR, SSG সব automatic, production-ready। 
+* Next.js হলো React এর উপর built full-stack framework, অর্থাৎ React এর সব সুবিধা নিয়ে আরও অনেক advanced feature দেয়।
+
+* Automatic SEO friendly – search engines সহজে content পড়তে পারে।
+
+* Server-side rendering (SSR) এবং static site generation (SSG) built-in, তাই তুমি manually server setup করার ঝামেলা কমিয়ে দিতে পারো।
+
+* Routing automatic (file-based routing), bundling ও optimization almost automatic।
+
+* Production-ready, তাই ছোট থেকে বড় app খুব দ্রুত deploy করা যায়।
+
+
+
+3️⃣ Vue – React এর alternative, beginner-friendly,  component-based, Nuxt দিয়ে full-stack ও SSR করা যায়।
+* Vue হলো React এর alternative, beginner-friendly এবং learning curve অনেক smooth।
+
+* Component-based UI development সহজ করে।
+
+* By default, CSR (client-side rendering) use করে, কিন্তু Nuxt.js ব্যবহার করলে Vue ও full-stack, SSR, SSG করতে পারা যায়।
+
+* Vue এর syntax অনেক readable, তাই ছোট ছোট projects বা quick prototypes বানাতে খুব ভালো।
+
+
+
+but the chain is 'vue' isn't that famous or usable nowadays beacause 'react' and 'next' has the most latest features . 'react'and 'next' runs the marketplace right now. And beacuse of next works based on react , so you first need to learn 'react' and then 'next'
