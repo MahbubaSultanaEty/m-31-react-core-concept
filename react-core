@@ -1,0 +1,29 @@
+🔹 React কী?
+
+React হলো একটি JavaScript library যা দিয়ে User Interface (UI) বানানো হয়, বিশেষ করে single-page web applications।
+
+*এটি তৈরি করেছে Meta (আগে Facebook নামে পরিচিত ছিল)।
+
+
+* React ব্যবহার করে আমরা ওয়েবসাইটের UI কে ছোট ছোট অংশে (components) ভাগ করে বানাতে পারি।
+
+* উদাহরণঃ
+একটা ওয়েবসাইটে থাকতে পারে
+Navbar, Card, Button, Footer
+React এ এগুলো আলাদা component হিসেবে তৈরি করা যায়।
+
+
+🔹 React এর মূল 3টা ধারণা
+1️⃣ Component
+UI কে ছোট ছোট reusable অংশে ভাগ করা।
+2️⃣ JSX
+JavaScript এর ভিতরে HTML এর মতো কোড লেখা যায়।
+
+Example:
+
+function App(){
+  return <h1>Hello World</h1>
+}
+
+3️⃣ State
+ডাটা change হলে UI automatically update হয়।
